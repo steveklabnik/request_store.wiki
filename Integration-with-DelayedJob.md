@@ -1,6 +1,6 @@
 If you use DelayedJob, be sure to use this plugin to clear the cache between jobs if you use cached values in your jobs:
 
-```
+```ruby
 module Delayed
   module Plugins
     class RequestStore < Plugin
