@@ -1,6 +1,7 @@
 If you use DelayedJob, be sure to use this plugin to clear the cache between jobs if you use cached values in your jobs:
 
-`module Delayed
+```
+module Delayed
   module Plugins
     class RequestStore < Plugin
       module Cache
@@ -22,4 +23,5 @@ If you use DelayedJob, be sure to use this plugin to clear the cache between job
   end
 end
 
-Delayed::Worker.plugins << Delayed::Plugins::RequestStore`
+Delayed::Worker.plugins << Delayed::Plugins::RequestStore
+```
