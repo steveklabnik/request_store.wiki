@@ -6,7 +6,7 @@ module Delayed
     class RequestStore < Plugin
       module Cache
         def after(job)
-          RequestStore.clear!
+          ::RequestStore.clear!
 
           super if defined?(super)
         end
